@@ -4,6 +4,10 @@
 > 앞으로 할 일은 [`plan.md`](plan.md), 함정은 [`claude-docs/troubleshooting.md`](claude-docs/troubleshooting.md).
 > PR 번호는 적지 않는다 — 미래에 확정되는 값이라 stale이 조용히 쌓인다. 찾으려면 제목으로 `git log --grep`.
 
+## 2026-12-23 · 미니앱 의존성 버전 올림
+
+- 무엇을: `miniapp/package-lock.json`의 vite 6.4.3 → 6.4.6.
+
 ## 2026-09-25 · 트러블슈팅 검사기 최신 사본 전파 — legacy: 면제
 
 - 왜: 전역 템플릿 검사기가 `legacy:` 표시 항목(단일 파일에서 원문 그대로 옮긴 옛 항목)을 4필드 스키마에서 면제하도록 바뀌었다. 옛 사본은 그런 항목을 「필수 필드 누락」으로 거부한다.
