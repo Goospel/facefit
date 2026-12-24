@@ -4,6 +4,10 @@
 > 앞으로 할 일은 [`plan.md`](plan.md), 함정은 [`claude-docs/troubleshooting.md`](claude-docs/troubleshooting.md).
 > PR 번호는 적지 않는다 — 미래에 확정되는 값이라 stale이 조용히 쌓인다. 찾으려면 제목으로 `git log --grep`.
 
+## 2026-12-24 · 미니앱 의존성 버전 올림 — semver · undici · vitest · source-map-js
+
+- 무엇을: `miniapp/package-lock.json`의 semver 7.8.5 → 7.8.6 · 6.3.1 → 6.3.2 · 5.7.2 → 5.7.3, undici 7.29.0 → 7.30.5, vitest 4.1.11 → 4.1.12, source-map-js 1.2.1 → 1.3.0.
+
 ## 2026-12-23 · 미니앱 의존성 버전 올림
 
 - 무엇을: `miniapp/package-lock.json`의 vite 6.4.3 → 6.4.6.
